@@ -1,0 +1,5 @@
+Asi se crea un nuevo archivo o se edita uno existente.
+Hola mundo.
+Python es genial.
+Este es un contenido nuevo.
+Con append no se borra lo anterior

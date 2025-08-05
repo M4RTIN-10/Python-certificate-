@@ -1,0 +1,32 @@
+{
+    "usuarios": [
+        {
+            "id": 1,
+            "nombre": "Alice",
+            "email": "alice@example.com",
+            "activo": true
+        },
+        {
+            "id": 2,
+            "nombre": "Bob",
+            "email": "bob@example.com",
+            "activo": false
+        },
+        {
+            "id": 3,
+            "nombre": "Charlie",
+            "email": "charlie@example.com",
+            "activo": true
+        }
+    ],
+    "administradores": [
+        {
+            "id": 101,
+            "nombre": "Admin A"
+        },
+        {
+            "id": 102,
+            "nombre": "Admin B"
+        }
+    ]
+}

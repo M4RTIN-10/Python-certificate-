@@ -1,0 +1,3 @@
+Ana: 8.5
+Luis: 9.0
+Camila: 7.2
